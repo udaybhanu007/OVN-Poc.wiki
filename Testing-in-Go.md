@@ -1,21 +1,37 @@
-**Testing in Go**
+# 1) **Introduction to Testing in Go**
 
-> 1. Full featured testing and profiling tools
-> 2. Complete API for test execution (like maven in other languages)
-> 3. Little support for assertions
+  > 1. Full featured testing and profiling tools
+  > 2. Complete API for test execution (like maven in other languages)
+  > 3. Little support for assertions
 
-**Test related packages in Go**
+  **Test related packages in Go**
 
-> 1. testing    -  home for working with testing
-> 2. testing/quick - specified for blackbox testing
-> 3. testing/iotest - very specific to reader/writers from an external source
-> 4. net/http/httptest - network applications like network I/O, including TCP/IP, UDP
+   > 1. testing    -  home for working with testing
+   > 2. testing/quick - specified for blackbox testing
+   > 3. testing/iotest - very specific to reader/writers from an external source
+   > 4. net/http/httptest - network applications like network I/O, including TCP/IP, UDP
 
-**Testing libraries outside Go**
+  **Testing libraries outside Go**
 
-> 1. testify - has good assertion experience
-> 2. Ginkgo - behavioral driven testing 
-> 3. GoConvey - browser based format than in command line
-> 4. **httpexpect - end to end webservices testing, popular for testing rest api**
-> 5. **gomock - mock your go objects**
-> 6. go-sqlmock - testing with sql mock .
+   > 1. testify - has good assertion experience
+   > 2. Ginkgo - behavioral driven testing 
+   > 3. GoConvey - browser based format than in command line
+
+   > _4. **httpexpect - end to end webservices testing, popular for testing rest api**_
+
+   > _5. **gomock - mock your go objects**_
+
+   > 6. go-sqlmock - testing with sql mock .
+
+***
+
+# 2) Creating and running tests 
+
+ **Naming Conventions**
+  
+  1. add **_test** to the file names egs : main_test.go (this does 2 things for us 1. it will get identified by the build tool for testing 2. when creating production builds these files will get excluded from the binaries that are created)
+  2. all the functions intended for testing should be **prefixed with Test** egs : TestFoo
+  3. accept one parameter to the test function which is a pointer to testing.T object egs: TestFoo(t *testing.T) (this is to use this object later in the function for example if a failure is reported and hence get access to the test runner)
+  4. you can have the test files in the same package as the source code, which will help you do whitebox testing
+  5. you can keep all the tests related to a particular package in another package but with a package name _test
+ 

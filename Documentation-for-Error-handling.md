@@ -1,8 +1,12 @@
 **In this document you will find the following :**
 
-1. Introduction of error in go
-    **1.2. Handling an error without a custom error handler**
-    **1.3. Creating a custom error handler**
+
+
+**1. Introduction of error in go**
+    
+    1.2. Handling an error without a custom error handler
+    
+    1.3. Creating a custom error handler
 
 ***
 
@@ -61,6 +65,8 @@ Now we can move error handling logic from AddUser to rootHandler.ServeHTTP funct
 1. Call actual handler function.
 2. If there is no error returned from handler, just return from the function.
 3. If there is an error: log the error and return an HTTP response to client
+
+   > Please check the code for servehttp in the RootHandler.go file
 
 Remember that we want to have two different main error types: **Client Error** for 4xx errors and **Server Error** (or Internal Error) for 5xx. We can declare interfaces based on the behavior we expect from these two types
 > But for simplicity, in the demo code i have combined them both to a single interface **APIError** . And in the real project in my opinion we should have the distinction.

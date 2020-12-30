@@ -33,5 +33,5 @@
   2. all the functions intended for testing should be **prefixed with Test** egs : TestFoo
   3. accept one parameter to the test function which is a pointer to testing.T object egs: TestFoo(t *testing.T) (this is to use this object later in the function for example if a failure is reported and hence get access to the test runner)
   4. you can have the test files in the same package as the source code, which will help you do whitebox testing
-  5. you can keep all the tests related to a particular package in another package but with a package name _test
+  5. you can keep all the tests related to a particular package in another package but with a package name _test egs : say your source code is in a package with name main then the tests for that package should be in main_test. This will help you do black box testing
  

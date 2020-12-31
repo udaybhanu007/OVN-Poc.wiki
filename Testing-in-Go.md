@@ -35,3 +35,30 @@
   4. you can have the test files in the same package as the source code, which will help you do whitebox testing
   5. you can keep all the tests related to a particular package in another package but with a package name _test egs : say your source code is in a package with name main then the tests for that package should be in main_test. This will help you do black box testing
  
+ **Writing tests**
+  1. Immediate failure - will exit the test function. **t.FailNow() , t.Fatal(args ...interface{}) , t.Fatalf(format string, args ..interface{})**
+  2. Non-Immediate failure - will continue with the other test functions. **t.Fail(), t.Error(args ..interface{}) , t.Errorf(format string, args ..interface{})**
+ 
+ **Sample code for a test** 
+   
+
+
+     func TestAddUser(t *testing.T) {
+	user := &domain.User{
+		ID:        7,
+		FirstName: "",
+		LastName:  "Soy",
+		Email:     "Rabb@email",
+	}
+	jsonUser, _ := json.Marshal(user)
+	request, err := http.NewRequest("POST", "/adduser", bytes.NewBuffer(jsonUser))
+	if err != nil {
+		t.Fatal(err)
+	}
+	response := httptest.NewRecorder()
+	helpers.RootHandler(controllers.AddUser).ServeHTTP(response, request)
+	if response.Result().StatusCode != 200 {
+		t.Errorf("expected status %v but got %v", 200, response.Result().StatusCode)
+	}
+    }
+ Running 

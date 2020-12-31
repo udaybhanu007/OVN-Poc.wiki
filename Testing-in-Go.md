@@ -61,4 +61,11 @@
 		t.Errorf("expected status %v but got %v", 200, response.Result().StatusCode)
 	}
     }
- Running 
+
+ Running Tests 
+
+  1) go test : - Run all tests in the current directory
+  2) go test {pkg1} {pkg2} {pkg3} .. {pkgn} :- test specified packages
+  3) go test ./... :- run tests in current package and its descendants
+  4) go test -v :- verbose output, can be combined with all the other commands
+  5) go test -run {regexp} :- run only tests matching {regexp}

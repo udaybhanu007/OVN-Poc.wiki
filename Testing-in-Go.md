@@ -38,8 +38,14 @@
  **Writing tests**
   1. Immediate failure - will exit the test function. **t.FailNow() , t.Fatal(args ...interface{}) , t.Fatalf(format string, args ..interface{})**
   2. Non-Immediate failure - will continue with the other test functions. **t.Fail(), t.Error(args ..interface{}) , t.Errorf(format string, args ..interface{})**
+  
+ **Other useful functions**
+  All the methods are from golang.org/pkg/testing
+  * Log and Logf, Helper, Skip, Skipf, SkipNow, Run, Parallel 
+
+  There are more..
  
- **Sample code for a test** 
+**Sample code for a test** 
    
 
 
@@ -69,3 +75,18 @@
   3) go test ./... :- run tests in current package and its descendants
   4) go test -v :- verbose output, can be combined with all the other commands
   5) go test -run {regexp} :- run only tests matching {regexp}
+
+ BenchMark Tests
+  
+ **Naming Conventions**
+  > 1) Prefix tests with "BenchMark"
+  > 2) Accept one parameter *testing.B
+ 
+ **Key testing.B Members** 
+  * b.N - no of times the tests needs to be executed
+  * b.StartTimer, b.StopTimer, b.ResetTimer
+  * b.RunParallel
+
+  **There are more..**
+
+  

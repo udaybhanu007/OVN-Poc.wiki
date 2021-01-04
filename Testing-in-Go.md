@@ -88,5 +88,8 @@
   * b.RunParallel
 
   **There are more..**
-
+ 
+ **Running Benchmark Tests**
+  1) go test -bench - run all tests including benchmark tests
+  2) go test -bench -benchtime 10s - run benchmark tests targeting specified time 
   

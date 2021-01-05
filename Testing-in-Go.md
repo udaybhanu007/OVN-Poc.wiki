@@ -112,3 +112,9 @@
 		}
 	}
     }
+
+**Profiling Tests**
+
+ 1) go test -benchmem : report memory allocation statistics for benchmarks
+ 2) go test -trace {trace.out} : record execution trace to {trace.out} for analysis
+ 3) got test {type} profile {file} :  generate profile of requested type : block, cover, cpu, mem, mutex

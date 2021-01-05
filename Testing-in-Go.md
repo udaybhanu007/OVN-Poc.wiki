@@ -92,4 +92,23 @@
  **Running Benchmark Tests**
   1) go test -bench - run all tests including benchmark tests
   2) go test -bench -benchtime 10s - run benchmark tests targeting specified time 
+ 
+ **Sample Benchmark Test**
   
+    func BenchmarkAddUser(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+		user := &domain.User{
+			ID:        i + 7,
+			FirstName: "acd",
+			LastName:  "Soy",
+			Email:     "Rabb@email",
+		}
+		response, err := makeRequestToAddUser(*user)
+		if err != nil {
+			b.Fatal(err)
+		}
+		if response.Result().StatusCode != 200 {
+			b.Errorf("expected status %v but got %v", 200, response.Result().StatusCode)
+		}
+	}
+    }

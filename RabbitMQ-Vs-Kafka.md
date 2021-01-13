@@ -1,5 +1,9 @@
 
-https://www.cloudamqp.com/blog/2019-12-12-when-to-use-rabbitmq-or-apache-kafka.html
+**Articles:**
+1. https://www.cloudamqp.com/blog/2019-12-12-when-to-use-rabbitmq-or-apache-kafka.html
+2. https://medium.com/better-programming/rabbitmq-vs-kafka-1ef22a041793
+3. https://jack-vanlightly.com/blog/2017/12/4/rabbitmq-vs-kafka-part-1-messaging-topologies
+4. https://stackoverflow.com/questions/42151544/when-to-use-rabbitmq-over-kafka
 
 
 ![](https://i.stack.imgur.com/KHpje.png)

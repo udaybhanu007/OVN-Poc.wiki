@@ -1,0 +1,1 @@
+It is important to have a message defined correctly, because how you define the message determines how the messages get encoded. So we should understand how to write a protocol buffer.

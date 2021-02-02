@@ -1,7 +1,7 @@
-VisaNet : 2 steps
+VisaNet : 2 steps/Use Cases
 
 1) Authorization service - the client is still waiting for authorization and getting the transaction done
-2) Clearing and settlement service (batch processing)
+2) Clearing and settlement service (batch processing) - they are not expecting any response. and that is why it is event based streaming
 
 
 
@@ -17,6 +17,9 @@ In my opinion, we will have to design a new kafka system, leveraging kafka conne
 
 1) If we use their already existing kafka system, we will be adding to their overhead. 
 2) They probably want to have newer technology compared to existing kafka implementation(kafka streaming, kafka connect with some nosql DB- say aerospike). 
+
+Designing Kafka Stream :
+
 
 
 

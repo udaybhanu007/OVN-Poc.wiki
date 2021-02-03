@@ -8,9 +8,10 @@
     3. Stream processing :  continuous and nonblocking option , egs : alerting on suspicious credit transactions or network activity (where we can wait 
     for the response more than ms but not for one day.)
 
-    Stream processing design patterns : Single-Event Processing, Processing with Local State (we will need this) etc 
+    
+**Stream processing design patterns : Single-Event Processing, Processing with Local State (we will need this) etc **
 
-VisaNet : 2 steps/Use Cases
+# VisaNet : 2 steps/Use Cases
 
 1) Authorization service - the client is still waiting for authorization and getting the transaction done
 2) Clearing and settlement service (batch processing) - they are not expecting any response. and that is why it is event based streaming

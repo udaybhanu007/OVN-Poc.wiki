@@ -8,7 +8,7 @@
     3. Stream processing :  continuous and nonblocking option , egs : alerting on suspicious credit transactions or network activity (where we can wait 
     for the response more than ms but not for one day.)
 
-# Stream processing design patterns : Single-Event Processing, Processing with Local State (we will need this) etc 
+    Stream processing design patterns : Single-Event Processing, Processing with Local State (we will need this) etc 
 
 VisaNet : 2 steps/Use Cases
 

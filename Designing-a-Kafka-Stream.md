@@ -1,3 +1,11 @@
+# Types of communication
+
+`1. Request-response : with response times ranging from submilliseconds to a few milliseconds. egs : online transaction processing (OLTP)`
+`2. Batch processing : data is loaded in huge batches once a day, reports are generated, and users look at the same reports until the next data load occurs`
+`3. Stream processing :  continuous and nonblocking option , egs : alerting on suspicious credit transactions or network activity (where we can wait for the response more than ms but not for one day.) `
+
+
+
 VisaNet : 2 steps/Use Cases
 
 1) Authorization service - the client is still waiting for authorization and getting the transaction done
